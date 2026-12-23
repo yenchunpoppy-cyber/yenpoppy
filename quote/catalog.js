@@ -148,13 +148,11 @@ window.CATALOG = {
     {
       id: 'pkg', name: '包裝設計', intro: '用印刷廠現有的盒型重新設計外觀：只做一個盒子 (禮盒外盒也算) NT$30,000 起，禮盒整組 NT$48,000 起',
       items: [
-        { id: 'p-pkg', name: '包裝設計', print: true, desc: '套用印刷廠的現成盒型做平面設計和完稿', note: '三種都用印刷廠現有的盒子形狀。想要特殊形狀或特別的打開方式 (需要重新開模)，另外報價。', options: [
+        { id: 'p-pkg', name: '包裝設計', print: true, desc: '套用印刷廠的現成盒型做平面設計和完稿', note: '兩種都用印刷廠現有的盒子形狀。想要特殊形狀或特別的打開方式 (需要重新開模)，另外報價。', options: [
           { id: 'box', name: '一個盒子或袋子', unit: '款', price: 35000, min: 30000, max: 40000, days: 18, desc: '一個紙盒、袋子或罐子。禮盒只做外面那個盒子，也選這個。含 3D 示意圖' },
-          { id: 'flat', name: '一張標籤或卡片', unit: '款', price: 15000, min: 13500, max: 17500, days: 12, desc: '貼在瓶罐上的標籤，或掛在商品上的卡片 (頭卡、吊卡)' },
           { id: 'gift', name: '禮盒整組', unit: '套', price: 55000, min: 48000, max: 62000, days: 30, desc: '盒子之外，手提袋、封口貼紙、小卡也一起設計，整組看起來是一套。含 3D 示意圖' }
         ] },
         { id: 'p-variant', name: '延伸款', print: true, desc: '同系列換口味或顏色，約主款的 3 成', options: [
-          { id: 'flat', name: '一張標籤或卡片', unit: '款', price: 6000, min: 5000, max: 7000, days: 3 },
           { id: 'box', name: '一個盒子或袋子', unit: '款', price: 10000, min: 9000, max: 12000, days: 3 }
         ] }
       ]
