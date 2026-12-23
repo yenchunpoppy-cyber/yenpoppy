@@ -148,13 +148,13 @@ window.CATALOG = {
     {
       id: 'pkg', name: '包裝設計', intro: '從標籤到禮盒，依包材分三種',
       items: [
-        { id: 'p-pkg', name: '包裝設計', print: true, desc: '套用印刷廠的現成盒型做平面設計和完稿', note: '三種都用現成盒型。只做禮盒外盒選「單盒／外盒」；要開新刀模或改盒型，結構另外報價。', options: [
-          { id: 'flat', name: '平面包材', unit: '款', price: 15000, min: 13500, max: 17500, days: 12, desc: '頭卡、標籤、吊卡等單片包材' },
+        { id: 'p-pkg', name: '包裝設計', print: true, desc: '套用印刷廠的現成盒型做平面設計和完稿', note: '三種都用印刷廠現有的盒子形狀。只做禮盒外盒選「單盒／外盒」；想要特殊形狀或特別的打開方式 (需要重新開模)，另外報價。', options: [
+          { id: 'flat', name: '標籤／頭卡', unit: '款', price: 15000, min: 13500, max: 17500, days: 12, desc: '貼在商品上的標籤、掛在商品上的頭卡或吊卡，一張平面的設計' },
           { id: 'box', name: '單盒／外盒', unit: '款', price: 35000, min: 30000, max: 40000, days: 18, desc: '一個紙盒、立袋、罐子，或只做禮盒外盒，含 3D 示意圖' },
           { id: 'gift', name: '整組禮盒', unit: '套', price: 55000, min: 48000, max: 62000, days: 30, desc: '外盒和手提袋、貼紙、小卡等配件整組設計，含 3D 示意圖' }
         ] },
         { id: 'p-variant', name: '延伸款', print: true, desc: '同系列換口味或顏色，約主款的 3 成', options: [
-          { id: 'flat', name: '平面包材', unit: '款', price: 6000, min: 5000, max: 7000, days: 3 },
+          { id: 'flat', name: '標籤／頭卡', unit: '款', price: 6000, min: 5000, max: 7000, days: 3 },
           { id: 'box', name: '單盒／外盒', unit: '款', price: 10000, min: 9000, max: 12000, days: 3 }
         ] }
       ]
