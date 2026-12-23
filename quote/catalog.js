@@ -121,9 +121,9 @@ window.CATALOG = {
       id: 'starter', name: '組合方案', intro: '依品牌現在的階段選，前期工作共用，比單買划算',
       items: [
         { from: true, id: 'b-pack', name: 'LOGO＋包裝組', unit: '組', price: 48000, min: 48000, max: 48000, fixed: true, days: 30, print: true,
-          desc: '要創立品牌、同時推出第一項商品。LOGO 基本＋主色與字體設定＋單一盒袋包裝 1 款（含 3D 示意圖）' },
+          desc: '要創立品牌、同時推出第一項商品。LOGO 基本＋主色與字體設定＋單盒包裝 1 款（含 3D 示意圖）' },
         { from: true, id: 'b-launch', name: '新品上市組', unit: '組', price: 46000, min: 46000, max: 46000, fixed: true, days: 25, print: true,
-          desc: '已經有品牌、要推出新品。單一盒袋包裝＋1 款延伸款＋上市社群圖片 6 張' },
+          desc: '已經有品牌、要推出新品。單盒包裝＋1 款延伸款＋上市社群圖片 6 張' },
         { from: true, id: 'b-holiday', name: '節慶限定企劃組', unit: '組', price: 75000, min: 75000, max: 75000, fixed: true, days: 35, print: true,
           desc: '中秋、年節或週年禮盒。節慶主視覺＋禮盒（外盒、手提袋、封口貼紙、小卡）＋社群圖片 6 張' }
         // 品牌起步組、開店宣傳組 2026-11-12 拿掉（新品牌入口改由 LOGO 三種方案負責）
@@ -148,14 +148,14 @@ window.CATALOG = {
     {
       id: 'pkg', name: '包裝設計', intro: '從標籤到禮盒，依包材分三種',
       items: [
-        { id: 'p-pkg', name: '包裝設計', print: true, desc: '套用印刷廠的現成盒型做平面設計和完稿，需要新結構另外報價', options: [
+        { id: 'p-pkg', name: '包裝設計', print: true, desc: '套用印刷廠的現成盒型做平面設計和完稿', note: '三種都用現成盒型。只做禮盒外盒選「單盒／外盒」；要開新刀模或改盒型，結構另外報價。', options: [
           { id: 'flat', name: '平面包材', unit: '款', price: 15000, min: 13500, max: 17500, days: 12, desc: '頭卡、標籤、吊卡等單片包材' },
-          { id: 'box', name: '單一盒袋', unit: '款', price: 35000, min: 30000, max: 40000, days: 18, desc: '一個紙盒、立袋或罐子的包裝，含 3D 示意圖' },
-          { id: 'gift', name: '禮盒組合', unit: '套', price: 55000, min: 48000, max: 62000, days: 30, desc: '外盒、手提袋、貼紙、小卡一起設計，含 3D 示意圖' }
+          { id: 'box', name: '單盒／外盒', unit: '款', price: 35000, min: 30000, max: 40000, days: 18, desc: '一個紙盒、立袋、罐子，或只做禮盒外盒，含 3D 示意圖' },
+          { id: 'gift', name: '整組禮盒', unit: '套', price: 55000, min: 48000, max: 62000, days: 30, desc: '外盒和手提袋、貼紙、小卡等配件整組設計，含 3D 示意圖' }
         ] },
         { id: 'p-variant', name: '延伸款', print: true, desc: '同系列換口味或顏色，約主款的 3 成', options: [
           { id: 'flat', name: '平面包材', unit: '款', price: 6000, min: 5000, max: 7000, days: 3 },
-          { id: 'box', name: '單一盒袋', unit: '款', price: 10000, min: 9000, max: 12000, days: 3 }
+          { id: 'box', name: '單盒／外盒', unit: '款', price: 10000, min: 9000, max: 12000, days: 3 }
         ] }
       ]
     },
@@ -239,6 +239,7 @@ window.CATALOG = {
 
   revisions: 2,          // 含修改次數
   revisionFee: 2000,     // 超出每次
+  lineId: '@527dcsdh',   // LINE 官方帳號基本 ID（Yen 2026-12-23 開通），試算結果「傳到 LINE 聊聊」用；留空就不顯示按鈕
   minFee: 5000,          // 單次合作最低金額（Yen 2026-11-11 改 5000）
   depositRate: 0.5,      // 訂金比例
   invoiceTax: 0.05,      // 代開發票營業稅
