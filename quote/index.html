@@ -399,7 +399,7 @@ section[aria-labelledby="h4"] input, section[aria-labelledby="h4"] textarea { ba
 
 /* 手機：類別按鈕等寬三欄，對齊整齊 */
 @media (max-width: 599px) {
-  .cats { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px !important; }
+  .cats { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px !important; }
   .cats button { width: 100%; padding: 0 4px !important; font-size: 14px !important; height: 40px !important; }
   .cat-intro { font-size: 13px; margin: 12px 0 14px; }
 }
@@ -457,7 +457,7 @@ section[aria-labelledby="h4"] input, section[aria-labelledby="h4"] textarea { ba
       </section>
 
       <section aria-labelledby="h2">
-        <div class="step-h"><span class="no">STEP <b>02</b></span><h2 id="h2">喜歡的風格</h2><p>選 1–2 種，不影響價格；也可以上傳參考圖。</p></div>
+        <div class="step-h"><span class="no">STEP <b>02</b></span><h2 id="h2">喜歡的風格 <small class="opt-tag">選填</small></h2><p>不影響價格，讓我先知道你喜歡的方向；也可以上傳參考圖。</p></div>
         <div class="styles" id="styles"></div>
         <div class="refs">
           <div class="field"><span class="lbl">參考圖 <small class="opt-tag">選填</small></span>
@@ -599,7 +599,7 @@ section[aria-labelledby="h4"] input, section[aria-labelledby="h4"] textarea { ba
       return `<button role="tab" type="button" data-cat="${c.id}" aria-selected="${c.id === st.cat}">${esc(c.name)}${n ? `<span class="n">${n}</span>` : ''}</button>`;
     }).join('');
     const cat = M.find(c => c.id === st.cat);
-    $('#catIntro').textContent = cat.intro;
+    $('#catIntro').innerHTML = esc(cat.intro) + (cat.more ? ` <a href="${cat.more.href}" target="_blank" rel="noopener">${esc(cat.more.text)} →</a>` : '');
     $('#items').innerHTML = cat.items.map(it => {
       const k = keyOf(it), n = st.qty[k] || 0, on = cardOn(it), r = resolve(it);
       return `<article class="item ${on ? 'on' : ''}" data-card="${it.id}">
