@@ -830,7 +830,7 @@ section[aria-labelledby="h4"] input, section[aria-labelledby="h4"] textarea { ba
   });
 
   // 一進來先看組合方案（最划算、新品牌最常問）
-  st.cat = 'starter';
+  st.cat = 'pkg'; // 2026-12-23：試算 9 人有 8 人算包裝，先開包裝、一個盒子放第一個
   { const c = new URLSearchParams(location.search).get('cat'); if (c && M.some(m => m.id === c)) st.cat = c; }
   // 手機版：試算結果放在聯絡表單之前，桌機放右側欄
   const mqMobile = matchMedia('(max-width: 920px)');
