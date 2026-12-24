@@ -1,0 +1,11 @@
+# 金鑰與本機設定，不可推上 GitHub
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+*.pem
+*.key
+
+# 系統檔
+.DS_Store
+Thumbs.db
