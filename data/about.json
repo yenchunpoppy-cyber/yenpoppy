@@ -274,6 +274,14 @@
       "industry": "Lifestyle",
       "work": "lazy-point",
       "scale": 0.85
+    },
+    {
+      "name": "SEA BREEZE",
+      "logo": "/uploads/logo-sea-breeze.png",
+      "industry": "Beauty",
+      "work": "",
+      "logoColor": "/uploads/logo-sea-breeze-color.png",
+      "scale": 1.25
     }
   ],
   "journey": [
