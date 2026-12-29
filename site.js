@@ -198,7 +198,7 @@ async function renderNav() {
     const c = await fetchJSON('/data/contact.json').catch(() => ({}));
     const foot = document.createElement('div');
     foot.className = 'mn-foot';
-    foot.innerHTML = `<p class="mn-links">${c.email ? `<a href="mailto:${escHTML(c.email)}">${escHTML(c.email)}</a>` : ''}${c.instagram ? `<a href="${escHTML(c.instagram)}" target="_blank" rel="noopener">Instagram ↗</a>` : ''}</p>`;
+    foot.innerHTML = `<p class="mn-links">${c.email ? `<a href="mailto:${escHTML(c.email)}">${escHTML(c.email)}</a>` : ''}${c.line ? `<a href="${escHTML(c.line)}" target="_blank" rel="noopener">LINE 官方帳號 ↗</a>` : ''}${c.instagram ? `<a href="${escHTML(c.instagram)}" target="_blank" rel="noopener">Instagram ↗</a>` : ''}</p>`;
     foot.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobileNav));
     mobileNav.appendChild(foot);
   }
@@ -1250,6 +1250,7 @@ async function renderFooter() {
   const links = [
     `<a href="/quote/">費用估算</a>`,
     c.email && `<a href="mailto:${escHTML(c.email)}">${escHTML(c.email)}</a>`,
+    c.line && `<a href="${escHTML(c.line)}" target="_blank" rel="noopener">LINE ${escHTML(c.lineId || '官方帳號')} ↗</a>`,
     c.instagram && `<a href="${escHTML(c.instagram)}" target="_blank" rel="noopener">Instagram ↗</a>`,
     c.behance && `<a href="${escHTML(c.behance)}" target="_blank" rel="noopener">Behance ↗</a>`,
     c.linkedin && `<a href="${escHTML(c.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>`,
