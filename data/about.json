@@ -266,7 +266,7 @@
       "industry": "Healthcare",
       "work": "tianyi-tcm",
       "logoColor": "/uploads/logo-tianyiai-color.png",
-      "scale": 1.0
+      "scale": 0.9
     },
     {
       "name": "LAZY POINT",
@@ -274,6 +274,14 @@
       "industry": "Lifestyle",
       "work": "lazy-point",
       "scale": 0.85
+    },
+    {
+      "name": "SEA BREEZE",
+      "logo": "/uploads/logo-sea-breeze.png",
+      "industry": "Beauty",
+      "work": "",
+      "logoColor": "/uploads/logo-sea-breeze-color.png",
+      "scale": 0.9
     }
   ],
   "journey": [
